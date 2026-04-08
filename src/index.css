@@ -37,6 +37,10 @@
 
   main {
     @apply min-h-screen relative bg-primary;
+    background: url('./assets/BG.png') no-repeat center center;
+    background-size: cover;
+    /* Optional: keeps the background from moving when you scroll */
+    background-attachment: fixed;
   }
 
   header {
